@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>实验8：Web软件部署</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <a href="../index.html" class="back-btn">← 返回首页</a>
+        <h1>实验8：Web软件部署</h1>
+
+        <h2>一、实验目的</h2>
+        <p>综合使用所学各类工具，构建和模拟一个网络环境，体验和实现Web静态站点从开发到部署的全过程。</p>
+
+        <h2>二、实验步骤与截图</h2>
+        <h3>1. Nginx配置校验</h3>
+        <p>使用nginx -t命令校验Nginx配置文件语法，确保配置无误，避免服务重载失败，保障网站稳定运行。</p>
+        <img src="../images/exp8-1.jpg" class="exp-img" alt="Nginx配置检查">
+
+        <h3>2. 网站文件上传部署</h3>
+        <p>通过FinalShell的SFTP文件传输功能，将本地开发完成的静态网站所有文件上传到Linux服务器的/var/www/html目录下。</p>
+        <img src="../images/exp8-2.jpg" class="exp-img" alt="网站文件上传">
+
+        <h3>3. 网站访问测试</h3>
+        <p>重载Nginx服务后，在Windows浏览器中输入虚拟机IP地址，成功访问到部署完成的静态网站，验证部署结果。</p>
+        <img src="../images/exp8-3.jpg" class="exp-img" alt="网站访问效果">
+
+        <h2>三、实验总结</h2>
+        <div class="summary">
+            <p>本次实验综合运用了前期所学的全部知识，完成了静态网站从本地开发、文件上传到服务器部署的完整流程，理解了Nginx Web服务器的工作机制，掌握了网站上线部署的全链路操作，形成了完整的Web开发与运维知识体系。</p>
+        </div>
+    </div>
+</body>
+</html>
